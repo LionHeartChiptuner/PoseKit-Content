@@ -1,0 +1,42 @@
+{
+    "format": "gt3poses",
+    "version": 2,
+    "name": "BM59",
+    "match": {
+        "itemIds": [
+            "BM59"
+        ],
+        "objectNames": []
+    },
+    "hasTrigger": true,
+    "useGrabPos": false,
+    "grabPos": {
+        "p": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "r": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    },
+    "jointCount": 0,
+    "poses": [],
+    "noAutoCopy": false,
+    "parts": [],
+    "pump": {
+        "poses": []
+    },
+    "magazine": {
+        "itemIds": [],
+        "magazineTypes": [
+            "mBM59"
+        ],
+        "poses": [],
+        "palmed": [],
+        "variants": []
+    }
+}
