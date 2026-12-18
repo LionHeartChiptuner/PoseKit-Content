@@ -4,7 +4,9 @@
     "name": "MB500 FullLength",
     "match": {
         "itemIds": [
-            "MB500Long"
+            "MB500Long",
+			"MB500Chopped",
+			"MB500Shorty"
         ],
         "objectNames": []
     },
