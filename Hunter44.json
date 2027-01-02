@@ -2686,8 +2686,6 @@
         "magazineTypes": [
             "mNone"
         ],
-        "poses": [],
-        "palmed": [],
-        "variants": []
+        "poses": []
     }
 }
