@@ -5,7 +5,25 @@
     "match": {
         "itemIds": [
             "12GaugeShell",
-            "12GaugeShell00Buckshot"
+            "12GaugeShell00Buckshot",
+			"12GaugeShellNo4Buckshot",
+			"12GaugeShellCannonball",
+			"12GaugeShellDragonsBreath",
+			"12GaugeShellFlechette",
+			"12GaugeShellFreedomfetti",
+			"12GaugeShellNo2Buckshot",
+			"12GaugeShellRedFlare",
+			"12GaugeShellSlug",
+			"12GaugeShellSWAG12FA",
+			"12GaugeShellSWAG12HE",
+			"12GaugeShellTripleHit",
+			"Volks_12GaugeBallshot",
+			"Volks_12GaugeHell",
+			"Volks_12GaugeNails",
+			"Volks_12GaugePennyshot",
+			"Volks_12GaugeStinger",
+			"Volks_BrassShells_12Gauge_Buckshot",
+			"Volks_BrassShells_12Gauge_Slug"
         ],
         "objectNames": []
     },
