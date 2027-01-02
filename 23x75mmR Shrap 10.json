@@ -4,7 +4,29 @@
     "name": "23x75mmR Shrap 10",
     "match": {
         "itemIds": [
-            "23x75mmR_Buckshot"
+			"23x75mmR_Barricade",
+			"23x75mmR_Buckshot",
+			"23x75mmR_CSGas",
+			"23x75mmR_Flash",
+			"23x75mmR_Shrap25",
+			"Volks_Ammo_23x75mmR_Explosive",
+			"Volks_Ammo_23x75mmR_Magnum",
+			"Luna23mmCommie",
+			"Luna23mmDragon",
+			"Luna23mmFlare",
+			"Luna23mm69",
+			"Luna23mmCannonball",
+			"Luna23mmGustaf",
+			"Luna23mmLemon",
+			"Luna23mmMPAVECH",
+			"Luna23mmNova",
+			"Luna23mmRedClusterFlare",
+			"Luna23mmShrap1000",
+			"Luna23mmShrapShrap",
+			"Luna23mmSwagHE",
+			"Luna23mmTripleHit",
+			"Luna23mmUltraPenetrator"
+			
         ],
         "objectNames": []
     },

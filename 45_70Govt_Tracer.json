@@ -4,7 +4,10 @@
     "name": "45_70Govt_Tracer",
     "match": {
         "itemIds": [
-            "45_70Govt_Tracer"
+			      "45_70Govt_HighGrain",
+			      "45_70Govt_JHP",
+			      "45_70Govt_Penetrator",
+            "45_70Govt_SoftPoint",
         ],
         "objectNames": []
     },
